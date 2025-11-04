@@ -1,0 +1,149 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width">
+    <title>payment selection page of restaurant</title>
+    <link rel="stylesheet" href="css/selectionpayment.css">
+</head>
+
+<body>
+    <!--nav bar of home page-->
+    <section class="navbar">
+        <a href="index.html">Home</a>
+        <a href="reservation.html">Reservation</a>
+        <a href="blog.html">Blogs</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact US</a>
+        <a href="help.html">Help</a>
+    </section>
+    <section class="navtwo">
+        <div class="text">
+            <h1><span style="color:#B89C65">Book</span> my table</h1>
+            <p>Never wait for your meal</p>
+        </div>
+        <button>Search <img src="images/search.PNG" width="20" height="20"></button>
+        <div class="but">
+            <img src="images/bell.PNG" height="30">
+            <a href="contact.html"><img src="images/emoji.PNG" height="30"></a>
+            <a href="like.html"><img src="images/heart.PNG" height="30"></a>
+        </div>
+        <div class="butt">
+            <img src="images/navimg.png" width="70">
+        </div>
+    </section>
+    <!--heading-->
+    <h1 class="head">Payment selection</h1>
+    <!--option method-->
+    <section class="option">
+        <div class="left">
+            <img src="images/pay.png" width="500" height="500">
+        </div>
+        <div id="right">
+            <select id="paymentSelect">
+                <option>Payment selection</option>
+                <option>Credit card</option>
+                <option>Debit card</option>
+                <option>Google pay</option>
+                <option>UPI</option>
+            </select>
+        </div>
+
+        <!--form for payment option-->
+        <section id="alt">
+            <div class="altleft">
+                <label for="name" >Card holders name</label><br>
+                <input type="text" id="cardname"><br>
+                <label for="nam">Expiry date</label><br>
+                <input type="text" id="date"><br>
+            </div>
+            <div class="altright">
+                <label for="number">Card number</label><br>
+                <input type="number" id="cardbno"><br>
+                <label for="Cvv">Cvv</label><br>
+                <input type="password"id="pass"><br>
+                <button onclick="window.location.href='success.html '">Proceed</button>
+            </div>
+        </section>
+    </section>
+    <script>
+        let paymentSelect = document.getElementById("paymentSelect");
+        let optiondetail = document.getElementById("right");
+        let creditdetail=document.getElementById("alt");
+        paymentSelect.addEventListener("change", () => {
+            if (paymentSelect.value === "Credit card") {
+                optiondetail.style.display = "none";
+                creditdetail.style.display="flex";
+            }
+        });
+        let cardclick=document.getElementById("cardname");
+        cardclick.addEventListener("click",()=>{
+            cardclick.value="nive";
+        });
+        let dateclick=document.getElementById("date");
+        dateclick.addEventListener("click",()=>{
+            dateclick.value="11-1-25";
+        });
+        let cardnoclick=document.getElementById("cardbno");
+        cardnoclick.addEventListener("click",()=>{
+            cardnoclick.value="345786";
+        });
+        let passclick=document.getElementById("pass");
+        passclick.addEventListener("click",()=>{
+            passclick.value="***";
+        });
+    </script>
+    <!--last page-->
+    <section class="last">
+        <section class="lastpage">
+            <div class="foot">
+                <h1>Company</h1>
+                <p>About us</p>
+                <p>Contact US</p>
+                <p>Customer review</p>
+                <p>Add your restaurant</p>
+            </div>
+            <div class="foot">
+                <h1>Policy info</h1>
+                <p>TErms & conditions</p>
+                <p>Cookies policy</p>
+                <p>Cancellation policy</p>
+                <p>Privacy policy</p>
+            </div>
+            <div class="foot">
+                <h1>Chennai</h1>
+                <p>Bangalore</p>
+                <p>Hyderabad</p>
+                <p>Mumbai</p>
+            </div>
+            <div class="foot">
+                <h1>Help</h1>
+                <p>Booking status</p>
+                <p>Add restaurant</p>
+            </div>
+        </section>
+        <hr>
+        <section class="lastpag">
+            <div class="foot">
+                <p>Pestaurant in chennai</p>
+                <p>Restaurant in Pune</p>
+            </div>
+            <div class="foot">
+                <p>Restaurant in bangalore</p>
+                <p>Restaurant in mumbai</p>
+            </div>
+            <div class="foot">
+                <p>Restaurant in hyderabad</p>
+                <p>Restaurant in kolkatta </p>
+            </div>
+        </section>
+    </section>
+    <!--footer-->
+    <section class="footer">
+        <p>@2025 Book my table .co.in.All Rights Reserved</p>
+        <img src="images/footer.PNG"></img>
+    </section>
+</body>
+
+</html>
